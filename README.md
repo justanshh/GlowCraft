@@ -52,3 +52,11 @@ Copyright (c) 2026 PluginCraft. All rights reserved.
 
 This software is proprietary. Unauthorized reverse engineering, decompilation,
 redistribution or resale is prohibited. See [LICENSE](LICENSE).
+
+## Issues
+
+Report bugs and request features at
+**[github.com/justanshh/GlowCraft/issues](https://github.com/justanshh/GlowCraft/issues)**.
+
+Please include the GlowCraft version, your host and OS, steps to reproduce,
+and the parameter values you used (a screenshot helps).
