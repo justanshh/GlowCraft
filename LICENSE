@@ -1,0 +1,8 @@
+GlowCraft
+Copyright (c) 2026 PluginCraft. All rights reserved.
+
+This software is proprietary. Unauthorized reverse engineering,
+decompilation, redistribution or resale is prohibited.
+
+The release build is hardened: symbols and debug information are stripped,
+custom sections are removed, and Rust panic/source-path strings are erased.
